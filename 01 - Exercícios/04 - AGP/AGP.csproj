@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="%40Models\**" />
+    <EmbeddedResource Remove="%40Models\**" />
+    <None Remove="%40Models\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="%40Modelos\Categoria.cs" />
+    <Compile Remove="%40Modelos\Cliente.cs" />
+    <Compile Remove="%40Modelos\Estado.cs" />
+    <Compile Remove="%40Modelos\Funcionario.cs" />
+    <Compile Remove="%40Modelos\LinhaProcesso.cs" />
+    <Compile Remove="%40Modelos\Prioridade.cs" />
+    <Compile Remove="%40Modelos\Processo.cs" />
+  </ItemGroup>
+
+ 
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+ 
+
+  <ItemGroup>
+    <Folder Include="%40Modelos\" />
+  </ItemGroup>
+
+</Project>
